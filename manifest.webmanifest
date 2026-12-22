@@ -1,0 +1,10 @@
+{
+  "name": "¡Vamos al Perú! Spaans oefenen",
+  "short_name": "Vamos",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#4a1a7a",
+  "theme_color": "#4a1a7a",
+  "lang": "nl",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
